@@ -1,0 +1,4 @@
+[project]
+name = "cohec"
+version = "0.1.0"
+description = "Perm keep checks for archives (python, single file, no dependencies)"
